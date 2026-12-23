@@ -7,6 +7,7 @@ workflows:
       vars:
         IPA_SOURCE: "https://github.com/jigganigs22-code/StandoffCheat/releases/download/standoff-game-v1/Standoff2.ipa"
         TARGET_FRAMEWORK: "auto"
+        CODE_SIGN_IDENTITY: "-"
     scripts:
       - name: Download game IPA
         script: |
@@ -19,8 +20,5 @@ workflows:
         script: |
           mkdir -p output
           bash shellswap.sh source.ipa "$TARGET_FRAMEWORK" "output/Standoff2-cheat.ipa"
-        environment:
-          vars:
-            CODE_SIGN_IDENTITY: "-"
     artifacts:
       - output/*.ipa
