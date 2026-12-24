@@ -4,7 +4,8 @@ workflows:
     max_build_duration: 60
     instance_type: mac_mini_m2
     environment:
-      vars:IPA_SOURCE: "https://github.com/jigganigs22-code/StandoffCheat/releases/download/ipa-v0.39.2/com.axlebolt.standoff2_0.39.2_und3fined.ipa"
+      vars:
+        IPA_SOURCE: "https://github.com/jigganigs22-code/StandoffCheat/releases/download/ipa-v0.39.2/com.axlebolt.standoff2_0.39.2_und3fined.ipa"
         TARGET_FRAMEWORK: "auto"
         CODE_SIGN_IDENTITY: "-"
     scripts:
